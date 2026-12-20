@@ -5,13 +5,15 @@
 We extend Saki's negative answer (25 November 2026, arXiv:2611.35041v1, Theorem 1) to Militaru's Question 2 (arXiv:2612.01235v1, §4, p. 16) by determining which positive powers of his group G of order 1280 occur as full rack automorphism groups. Every Gⁿ with n ≥ 2 occurs on a finite quandle. Two graph subgroups on each consecutive pair of factors eliminate the outer automorphisms that obstruct realization of G. For any centerless K with no section isomorphic to G, the obstruction persists for G × K, even on infinite racks.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25439090](https://doi.org/10.5281/zenodo.25439090)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25439089](https://doi.org/10.5281/zenodo.25439089)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [militaru-2026-question-2-rack-automorphism-groups](https://mathesis-omega-research.apps.chrono-ai.fun/papers/militaru-2026-question-2-rack-automorphism-groups?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/militaru-2026-question-2-rack-automorphism-groups?version=1
+Haobo Ma, Wenlin Zhang (2026). Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups. Mathesis, version 1. https://doi.org/10.5281/zenodo.25439090
 
 ## Statement progress
 
