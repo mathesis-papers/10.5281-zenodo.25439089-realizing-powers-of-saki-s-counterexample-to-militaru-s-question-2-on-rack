@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 85968,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "e8431f6a11ad874f4109a12af275fdeb8a8237157df882c6bda8829027747b40",
+      "sha256": "e8431f6a11ad874f4109a12af275fdeb8a8237157df882c6bda8829027747b40"
+    },
+    "source": {
+      "bytes": 8099,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "6b5209fd85af3f244587e22def7dde309d6e713aa390feea6f7513a1b781092d",
+      "sha256": "6b5209fd85af3f244587e22def7dde309d6e713aa390feea6f7513a1b781092d"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Saki's negative answer (25 November 2026, arXiv:2611.35041v1, Theorem 1) to Militaru's Question 2 (arXiv:2612.01235v1, §4, p. 16) by determining which positive powers of his group G of order 1280 occur as full rack automorphism groups. Every Gⁿ with n ≥ 2 occurs on a finite quandle. Two graph subgroups on each consecutive pair of factors eliminate the outer automorphisms that obstruct realization of G. For any centerless K with no section isomorphic to G, the obstruction persists for G × K, even on infinite racks.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/FiniteGroups/Quandles/MilitaruQuestionTwo.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 85968,
+      "sha256": "e8431f6a11ad874f4109a12af275fdeb8a8237157df882c6bda8829027747b40",
+      "url": "/api/v1/collected-papers/militaru-2026-question-2-rack-automorphism-groups/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T05:04:18.476672937Z",
+    "record": "militaru-2026-question-2-rack-automorphism-groups",
+    "repository_name": "10.5281-zenodo.25439089-realizing-powers-of-saki-s-counterexample-to-militaru-s-question-2-on-rack",
+    "source": {
+      "bytes": 8099,
+      "sha256": "6b5209fd85af3f244587e22def7dde309d6e713aa390feea6f7513a1b781092d",
+      "url": "/api/v1/collected-papers/militaru-2026-question-2-rack-automorphism-groups/files/source?version=1"
+    },
+    "title": "Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T05:04:18.476672937Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "militaru-2026-question-2-rack-automorphism-groups"
+  }
+}

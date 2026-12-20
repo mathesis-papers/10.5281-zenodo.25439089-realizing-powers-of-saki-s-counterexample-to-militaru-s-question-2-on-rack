@@ -1,0 +1,382 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Rack automorphism groups; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Realizing powers of Saki's counterexample to\\ Militaru's Question 2 on rack automorphism groups}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend Saki's negative answer (25 November 2026, arXiv:2611.35041v1,
+Theorem~1) to Militaru's Question~2 (arXiv:2612.01235v1, \S4, p.~16)
+by determining which positive powers of his group \(G\) of order \(1280\)
+occur as full rack automorphism groups.
+Every \(G^n\) with \(n\ge2\) occurs on a finite quandle.
+Two graph subgroups on each consecutive pair of factors eliminate the outer
+automorphisms that obstruct realization of \(G\).
+For any centerless \(K\) with no section isomorphic to \(G\), the obstruction
+persists for \(G\times K\), even on infinite racks.
+\end{abstract}
+
+\section{A change at the second power}
+Militaru's Question~2 \cite[p.~16]{M} reads
+``Is every finite group with trivial center the automorphism group of a finite
+rack, or of a finite quandle?'' Saki answered both parts negatively
+\cite[Theorem~1]{S}. We show that his counterexample becomes realizable
+as soon as we take two or more copies. In one copy a single outer
+automorphism preserves every possible stabilizer and translation pair
+up to conjugacy. In two copies a diagonal and a twisted diagonal distinguish
+even automorphisms that preserve every element class.
+
+Put \(F=\mathbb F_{16}\), choose \(\lambda\in F^\times\) of order five and set
+\(P=F\times F\), with product
+\[
+ (v,z)(w,t)=(v+w,z+t+vw^2).
+\]
+Biadditivity of \(vw^2\) gives associativity. The identity is \((0,0)\)
+and \((v,z)^{-1}=(v,z+v^3)\). Let \(D=\langle d\rangle\) be cyclic of order
+five and set \(G=P\rtimes D\), where
+\[
+ d(v,z)d^{-1}=(\lambda v,\lambda^3z).
+\]
+This action respects the product since the cross term scales by \(\lambda^3\).
+In Saki's coordinates \cite[\S3]{S}, the cross term is \(x^2y^4\) and
+\(d\) scales both coordinates by \(a\) of order five. Taking
+\(v=x^2,\ w=y^2,\ \lambda=a^2\) gives our formulas since \(a^6=a\).
+A \emph{section} of a group is a quotient of one of its subgroups.
+
+\begin{theorem}\label{main}
+For \(n\ge2\) there is a quandle on \(296n+2560(n-1)\) points with full
+automorphism group \(G^n\). If \(K\) is a centerless group with no section isomorphic to \(G\), then
+\(G\times K\) is centerless and is not the full automorphism group of any
+rack. In particular, taking \(K=1\) gives a centerless group of order
+\(16^2\cdot5=1280\) that no rack or quandle realizes.
+\end{theorem}
+
+\section{The obstruction on an orbit}
+In a rack \(X\), every right translation \(r_x(y)=y\mathbin{\triangleleft}x\)
+is a bijection preserving the operation. A quandle also satisfies \(r_x(x)=x\).
+For a group \(L\), write \(C_L(s)\) and \(N_L(H)\) for the centralizer
+of \(s\) and the normalizer of \(H\). We use Saki's obstruction and his construction
+\cite[Proposition~2]{S,T}.
+
+\begin{lemma}\label{test}
+Suppose \(L\) is centerless and \(\beta\) is an outer automorphism of \(L\).
+If \((\beta(H),\beta(s))\) is simultaneously conjugate to \((H,s)\)
+for every pair satisfying
+\begin{equation}\label{pair}
+ s\in L,\qquad H\le C_L(s),\qquad N_{C_L(s)}(H)=H,
+\end{equation}
+then no rack has full automorphism group \(L\).
+For realization, let \(L\) be finite and select a set of simultaneous conjugacy
+classes in \eqref{pair} whose setwise stabilizer in \(\operatorname{Aut}(L)\)
+consists of inner automorphisms. If the conjugates of the selected \(s\)'s
+generate \(L\), a quandle realizes \(L\) with one orbit \(L/H\) per class.
+\end{lemma}
+\begin{proof}
+Identify \(L\) with the full automorphism group of such a rack.
+Write \(\beta\) for the given automorphism.
+For \(x\in X\), put \(H=L_x\) and \(s=r_x\). Since \(r_{gx}=gr_xg^{-1}\),
+we have \(H\le C_L(s)\). As in Militaru's Lemma~2.1 \cite{M}, take
+\(u\in N_{C_L(s)}(H)\). On the orbit of \(x\), the rule \(gx\mapsto gux\)
+gives a permutation since \(u\) normalizes \(H\), with inverse given by
+\(u^{-1}\). Extend it by the identity elsewhere. It commutes with \(L\)
+and preserves the label \(r_y\) at each point \(y\) since \(usu^{-1}=s\).
+It therefore preserves the operation. It lies in \(Z(L)=1\), so \(u\in H\).
+
+Choose one \(x\) on each orbit and take \(b\in L\) with
+\(\beta(H)=bHb^{-1}\) and \(\beta(s)=bsb^{-1}\).
+On this orbit put \(f(gx)=\beta(g)bx\). The two stabilizers
+\(\beta(H)\) and \(L_{bx}\) agree, so this gives a bijection.
+Together these maps satisfy \(f(gy)=\beta(g)f(y)\) and
+\(r_{f(y)}=\beta(r_y)\) by equivariance of the translations.
+Hence \(f(r_y(z))=r_{f(y)}(f(z))\). Now \(f\in L\) induces \(\beta\)
+by conjugation, a contradiction.
+
+For the construction, take one representative per selected class and form the disjoint
+union of \(L/H\), with left action by \(L\). Label \(gH\) by
+\(\rho(gH)=gsg^{-1}\). This is well defined since \(H\le C_L(s)\).
+Also \(s\in H\) by \eqref{pair}, since \(s\) normalizes \(H\).
+Thus \(r_x(y)=\rho(x)y\) fixes \(x\), and equivariance of \(\rho\)
+makes every element of \(L\) an automorphism. The action kernel centralizes
+all labels, hence is trivial by generation and centerlessness. Consequently
+the translations generate the acting copy of \(L\).
+Every quandle automorphism normalizes it and induces an automorphism
+of \(L\) permuting the selected classes. This is inner, so composing with
+a suitable element of \(L\) leaves an equivariant label-preserving permutation.
+It fixes each orbit setwise by distinctness of the classes. Within an orbit
+it must send \(H\) to some \(gH\) with \(g\in N_L(H)\cap C_L(s)=H\),
+so fixes every point.
+\end{proof}
+
+\begin{corollary}\label{q4}
+A rack with centerless full automorphism group is a quandle.
+If that group is finite, the rack is finite.
+\end{corollary}
+\begin{proof}
+The first part of the proof gives \(r_x\in L_x\), so \(r_x(x)=x\).
+Two orbits with the same pair class could be interchanged by an equivariant
+label-preserving bijection and its inverse, matching representatives with
+identical pairs. Extended by the identity, this gives a nonidentity central
+automorphism, impossible. A finite group gives finitely many classes and
+finite orbits \cite[p.~3]{T}.
+\end{proof}
+
+\section{How the two factors can interact}
+Kov\'acs \cite{K} observed that the common section below must be centerless.
+For a general finite normalizer formula see \cite[Theorem~5.11]{MP}.
+For a subgroup \(H\le C\times E\), let \(A,B\) be its projections and put
+\(A_0=\{a:(a,1)\in H\}\), \(B_0=\{b:(1,b)\in H\}\).
+These subgroups are normal in \(A,B\), respectively, by conjugation in \(H\).
+
+\begin{lemma}\label{quot}
+If \(H\) is self-normalizing in \(C\times E\), then
+\(A/A_0\simeq B/B_0\) is centerless. If \(A\) is a finite \(p\)-group,
+then \(H=A\times B\) and \(N_C(A)=A\).
+\end{lemma}
+\begin{proof}
+The rule \(aA_0\mapsto bB_0\) for \((a,b)\in H\) is an isomorphism.
+Indeed, two such pairs differ in their first coordinate by an element
+of \(A_0\) exactly when they differ in their second by an element of
+\(B_0\), and multiplication is coordinatewise. If \(aA_0\) is central,
+then for each \((x,y)\in H\) we have
+\[
+ (a,1)(x,y)(a,1)^{-1}=(axa^{-1}x^{-1},1)(x,y)\in H.
+\]
+The same holds for \(a^{-1}\), so \((a,1)\in H\) by self-normalization.
+Thus \(aA_0=1\). Every nontrivial finite \(p\)-group has nontrivial center
+by the class equation. Hence for such a projection \(A\) the quotient
+is trivial and \(H=A\times B\). Now \(N_C(A)\times1\) normalizes \(H\).
+\end{proof}
+
+\section{The exclusion in Theorem~\ref{main}}
+Write \(Z=\{0\}\times F\), a central subgroup of \(P\).
+Each \(d^i\ne1\) in \(D\) fixes only the identity of \(P\), so
+\(C_G(d^i)=D\) and \(Z(G)=1\) by faithfulness of the action.
+Thus \(G\times K\) is centerless. The \(P\)-conjugacy class of \(d^i\)
+has size \(|P|\), hence fills \(Pd^i\). Thus for \(s\notin P\) the
+centralizer \(C_G(s)\) is conjugate to \(D\), and for
+\(s\in P\setminus\{1\}\) it lies in \(P\). In either case it has prime-power order.
+
+Consider Saki's automorphism \cite[Appendix~A]{T}, in our coordinates,
+\[
+ \alpha(d)=d,\qquad \alpha(v,z)=(v,z+v^8).
+\]
+Indeed \(v^8=x\) when \(v=x^2\). Additivity and \(\lambda^8=\lambda^3\)
+make this an involutory automorphism. Any conjugator inducing it would
+lie in \(C_G(d)=D\) and act trivially on \(P/Z\), hence be the identity.
+Thus \(\alpha\) is outer. It preserves conjugacy classes outside \(P\)
+and fixes \(Z\) pointwise. For \(v\ne0\), conjugating \((v,z)\) by
+\((uv,0)\) adds \(v^3(u^2+u)\) to \(z\). We can choose
+\(u^2+u=v^5\) since \((v^5)^4=v^5\) and every quadratic over
+\(\mathbb F_4\) splits over \(F\). This conjugation adds \(v^8\), so
+each element is conjugate to its image under \(\alpha\).
+
+Apply Lemma~\ref{test} with \(L=G\times K\) and
+\(\beta=\alpha\times\mathrm{id}_K\), outer by restriction to the first factor.
+Take a pair \((H,(s,t))\) as in \eqref{pair} and use Lemma~\ref{quot}
+with \(C=C_G(s)\), \(E=C_K(t)\).
+If \(s\ne1\), then \(C\) is a finite \(p\)-group, so \(H=A\times B\)
+and \(A=C\). Here we use the normalizer condition for finite \(p\)-groups.
+Indeed, for \(A<C\) the number of fixed cosets of \(A\) on \(C/A\)
+is \([N_C(A):A]\), positive and divisible by \(p\) by orbit counting.
+If \(gsg^{-1}=\alpha(s)\), then \(gCg^{-1}=\alpha(C)\), so
+\((g,1)\) conjugates the pair to its image under \(\beta\).
+
+Suppose \(s=1\). If \(A\le P\), Lemma~\ref{quot} gives \(N_G(A)=A\),
+impossible by the normalizer condition in \(P\) or by normality if \(A=P\).
+Thus \(A\) contains a conjugate of \(D\), by the coset calculation above.
+We can conjugate the pair first so that \(D\le A\), since \(\beta\)
+respects conjugacy. Both \(Z\) and \(P/Z\) are irreducible \(D\)-modules
+over \(\mathbb F_2\). The scalars \(\lambda^3,\lambda\) each generate
+\(F\) as a field since no proper subfield has a unit of order five.
+
+If \(A\cap P\le Z\), then \(A\le ZD\), which \(\alpha\) fixes pointwise.
+Otherwise \(A\cap P\) maps onto \(P/Z\) by irreducibility.
+The squares \((v,z)^2=(0,v^3)\) then give a nonidentity element of
+\(A\cap Z\), forcing \(Z\le A\) and hence \(A=G\).
+In this last case \(A_0\ne1\), since \(G/A_0\) is a section of \(K\).
+Every nontrivial normal subgroup of \(G\) contains \(Z\).
+Indeed, one meeting \(P\) trivially centralizes \(P\) by commutators
+and hence lies in \(P\), since elements outside \(P\) fix no nonidentity
+element of \(P\). A nontrivial intersection with \(P\) meets \(Z\)
+nontrivially by the square formula, and irreducibility gives all of \(Z\).
+Thus \(Z\le A_0\). As \(\alpha\) acts trivially modulo \(Z\),
+\(\beta(H)=H\) also in this case. The translation \((1,t)\) stays fixed,
+completing the proof.\hfill\(\square\)
+
+\section{Realizing every higher power}
+Set \(L=G^n\), \(n\ge2\), and write \(u=(1,0)\in P\).
+Choose \(b\in F^\times\) of order three. For \(k\in F^\times\)
+let \(T_k\) fix \(d\) and act by \((v,z)\mapsto(kv,k^3z)\).
+These are automorphisms by the cross term in the product law.
+We use a path on the factors, as in Jung's construction for simple
+groups \cite[Definition~2 and Theorem~10]{J}. Here no union of element
+classes can distinguish \(\alpha\) from the identity on classes.
+We encode each edge by two subgroups instead.
+
+In each coordinate \(i\), choose the pairs \((C_L(s),s)\) for
+\(s=d_i,u_i\), where the subscript puts an element in that coordinate
+and identities elsewhere. For \(1\le i<n\) also choose
+\[
+ (H_{i,k},1),\qquad H_{i,k}=\{g\in L:g_{i+1}=T_k(g_i)\},
+ \qquad k\in\{1,b\}.
+\]
+A graph of an automorphism \(T\) in \(G^2\) is self-normalizing.
+Indeed conjugation by \((x,y)\) changes \(T\) to
+\(\operatorname{Int}(y)T\operatorname{Int}(x)^{-1}\), with
+\(\operatorname{Int}(x)\) conjugation by \(x\). Equality forces
+\(y=T(x)\) since \(Z(G)=1\). The remaining factors are unrestricted,
+so all pairs satisfy \eqref{pair}. Graphs are conjugate precisely when
+their maps differ by an inner automorphism. Inner automorphisms induce
+on \(P/Z\) exactly the scalars in \(\langle\lambda\rangle\).
+Thus \(T_1,T_b,T_{b^{-1}}\) are pairwise distinct modulo inner
+automorphisms. Different edges are distinguished by the two coordinate
+subgroups they fail to contain. The element pairs are distinct by support
+and order. The conjugates of \(d\) fill \(Pd\), so the labels generate \(L\).
+
+Suppose an automorphism permutes the selected classes. The order-five
+labels force it to permute the factors, since the normal closure of \(d_i\)
+is exactly the \(i\)-th factor. The order-four labels then force each
+factor map to preserve also the class of \(u\). We determine these maps
+up to inner automorphisms.
+
+\begin{lemma}\label{shear}
+Every automorphism of \(G\) preserving the classes of \(d\) and \(u\)
+is, modulo inner automorphisms, of the form
+\[
+ S_c(d)=d,\qquad S_c(v,z)=(v,z+cv^8),\qquad c\in F .
+\]
+The only inner \(S_c\) is \(S_0\).
+\end{lemma}
+\begin{proof}
+Conjugate to fix \(d\). The unique Sylow two-subgroup \(P\) and
+\(Z=Z(P)\) are characteristic. Indeed, a nonzero \(v\) has
+\(vw^2\ne wv^2\) for \(w\notin\{0,v\}\).
+On \(P/Z\) the map commutes with multiplication by \(\lambda\),
+so it is \(F\)-linear. The class of \(u\) forces its scalar to lie in
+\(\langle\lambda\rangle\). Conjugating by a power of \(d\) makes this
+scalar one. Squares now force the map to fix \(Z\) pointwise since
+the nonidentity squares of elements of \(P\) span \(Z\) by irreducibility.
+The map is therefore \((v,z)\mapsto(v,z+f(v))\) with \(f\) additive
+by the product law. It satisfies \(f(\lambda v)=\lambda^3 f(v)\).
+As \(1,\lambda,\lambda^2,\lambda^3\) form a binary basis and
+\(\lambda^8=\lambda^3\), this yields \(f(v)=f(1)v^8\).
+All these shears are automorphisms, and an inner one must be trivial
+by the argument for \(\alpha\).
+\end{proof}
+
+After inner adjustments the factor maps are shears. They preserve
+the scalars induced on \(P/Z\) by the graph maps. Hence the factor
+permutation preserves adjacency and cannot reverse an edge, since reversal
+replaces \(b\) by \(b^{-1}\) modulo \(\langle\lambda\rangle\).
+A directed path has no nonidentity automorphism.
+On each edge both graph classes are therefore fixed individually.
+Writing \(S_c,S_e\) for its two factor maps, the diagonal gives
+\(S_eS_c^{-1}\) inner, hence \(e=c\). The second graph gives
+\(S_cT_b S_c^{-1}T_b^{-1}\) inner. But
+\(T_b S_c T_b^{-1}=S_{b^{-5}c}\), so \(c=b^{-5}c\) and \(c=0\).
+Every vertex lies on an edge. The stabilizer thus consists of inner
+automorphisms.
+
+Finally \(C_G(u)\le P\) has order \(32\), since commutation requires
+\(v^2=v\) and leaves \(z\) free. The two element orbits contribute
+\(1280/5+1280/32=296\) points per vertex and each graph has index
+\(1280\). Lemma~\ref{test} proves the stated realization.\hfill\(\square\)
+
+\section{Consequences}
+\begin{corollary}
+Realizability by finite quandles is not inherited by direct factors.
+Also \(G\times S_3^m\) is excluded for every \(m\ge1\).
+\end{corollary}
+\begin{proof}
+Compare \(G^2\) with \(G\). The other assertion follows since \(S_3^m\)
+is centerless and has order prime to five.
+\end{proof}
+
+\begin{corollary}
+Jung's third open question \cite[p.~12]{J} has a negative answer even for
+a nonsplit extension with nonabelian simple kernel.
+\end{corollary}
+\begin{proof}
+Let \(E=\mathbb F_9\), let \(\sigma\) be cubing and let \(K\) consist of
+the projective semilinear transformations \(A\sigma^i\) of the projective
+line over \(E\), with \(A\in\operatorname{GL}_2(E)\), \(i=0,1\), and
+\(\det A\) square exactly when \(i=0\). Scalar changes preserve this rule,
+which is closed under composition since cubing preserves square classes.
+The kernel \(N=\operatorname{PSL}_2(9)\) of projection onto the field
+automorphisms has order \(9(9^2-1)/2=360\) and is nonabelian simple.
+Indeed its action is doubly transitive by translations and inversion
+\(x\mapsto-1/x\). Any nontrivial normal subgroup acts transitively,
+since its orbits form a block system and the action is faithful.
+Thus the quotient is an image of a point stabilizer, hence solvable
+by the affine form of that stabilizer. Yet \(N\) is perfect since upper
+and lower elementary matrices generate by elimination, and each is a
+commutator with a determinant-one diagonal matrix having first entry
+\(a\) with \(a^2\ne1\), which scales its parameter by \(a^{\pm2}\).
+So the quotient is trivial.
+
+No element \(A\sigma\) of the other coset squares to the identity.
+Otherwise \(AA^\sigma=tI\), so \(A^\sigma A=tI\) too, whence
+\(t^\sigma=t\). Then \(t^2=1\), whereas
+\(\det(AA^\sigma)=(\det A)^4=-1\).
+Thus \(K\) is centerless since its center meets \(N\) trivially and
+would otherwise have order two. Now \(|K|=720<1280\), so
+Theorem~\ref{main} excludes \(G\times K\). Its quotient by \(1\times N\)
+is \(G\times C_2\), and a section would lift the second generator to
+an involution over the other coset, impossible.
+\end{proof}
+
+For Militaru's Question~1 this gives families on both sides of the
+classification problem. For Question~3 on simple groups see Jung
+\cite[Theorem~1]{JS}. Corollary~\ref{q4} treats Question~4 for centerless
+groups. Saki \cite[Theorem~1.1]{SR} gives the implication from rack to
+finite quandle realization for all finite groups.
+
+\paragraph{Formal scope.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/FiniteGroups/Quandles/MilitaruQuestionTwo.lean}{\texttt{MilitaruQuestionTwo.lean}},
+\texttt{Militaru.result} negates the universal finite realization statement
+for racks or quandles. Its supporting theorem \texttt{no\_rack} excludes
+arbitrary rack carriers for the group \(G\) above. The supporting \texttt{question\_two}
+combines order, center and both finite exclusions. The product arguments,
+construction and corollaries are written proofs. A separate finite check
+compares the coordinate laws and tests both graph classes under shears
+and reversal.
+
+\begin{thebibliography}{9}
+\bibitem{M} G. Militaru, \emph{Which groups are automorphism groups of racks?}
+\href{https://arxiv.org/abs/2612.01235v1}{arXiv:2612.01235v1} (2026).
+See also \href{https://arxiv.org/abs/2612.01235v4}{v4}, \S4, p.~16.
+\bibitem{S} A. Saki, \emph{A centerless group that is not the automorphism group of a rack},
+\href{https://arxiv.org/abs/2611.35041v1}{arXiv:2611.35041v1} (2026).
+\bibitem{T} A. Saki, \emph{The smallest centerless group that is not the automorphism group of a rack},
+\href{https://arxiv.org/abs/2611.35041v2}{arXiv:2611.35041v2} (2026).
+\bibitem{K} L.~G. Kov\'acs, \href{https://www.gap-system.org/ForumArchive/Kovacs.1/L.1/Re__Self.1/1.html}{Re: Self-normalized subgroups}, GAP Forum, 9 October 2002.
+\bibitem{MP} B. Masterson and G. Pfeiffer, \emph{On the table of marks of a direct product of finite groups}, \href{https://arxiv.org/abs/1704.03433v1}{arXiv:1704.03433v1} (2017).
+\bibitem{J} H.~C. Jung, \emph{Quandle automorphism groups of products of nonabelian simple groups and finite abelian groups}, \href{https://doi.org/10.5281/zenodo.25293217}{Zenodo 25293217} (2026).
+\bibitem{JS} H.~C. Jung, \emph{Every finite nonabelian simple group is the automorphism group of a finite quandle}, \href{https://doi.org/10.5281/zenodo.24983028}{Zenodo 24983028} (2026).
+\bibitem{SR} A. Saki, \emph{Full automorphism groups of racks and quandles}, \href{https://doi.org/10.5281/zenodo.25188510}{Zenodo 25188510} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
